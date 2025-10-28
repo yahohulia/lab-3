@@ -1,0 +1,11 @@
+D:\oop-labs\oop_lab_3\Entity\bin\Debug\net8.0\Entity.deps.json
+D:\oop-labs\oop_lab_3\Entity\bin\Debug\net8.0\Entity.dll
+D:\oop-labs\oop_lab_3\Entity\bin\Debug\net8.0\Entity.pdb
+D:\oop-labs\oop_lab_3\Entity\obj\Debug\net8.0\Entity.GeneratedMSBuildEditorConfig.editorconfig
+D:\oop-labs\oop_lab_3\Entity\obj\Debug\net8.0\Entity.AssemblyInfoInputs.cache
+D:\oop-labs\oop_lab_3\Entity\obj\Debug\net8.0\Entity.AssemblyInfo.cs
+D:\oop-labs\oop_lab_3\Entity\obj\Debug\net8.0\Entity.csproj.CoreCompileInputs.cache
+D:\oop-labs\oop_lab_3\Entity\obj\Debug\net8.0\Entity.dll
+D:\oop-labs\oop_lab_3\Entity\obj\Debug\net8.0\refint\Entity.dll
+D:\oop-labs\oop_lab_3\Entity\obj\Debug\net8.0\Entity.pdb
+D:\oop-labs\oop_lab_3\Entity\obj\Debug\net8.0\ref\Entity.dll

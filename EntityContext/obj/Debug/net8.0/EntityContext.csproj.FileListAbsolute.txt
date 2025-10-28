@@ -1,0 +1,15 @@
+D:\oop-labs\oop_lab_3\EntityContext\bin\Debug\net8.0\EntityContext.deps.json
+D:\oop-labs\oop_lab_3\EntityContext\bin\Debug\net8.0\EntityContext.dll
+D:\oop-labs\oop_lab_3\EntityContext\bin\Debug\net8.0\EntityContext.pdb
+D:\oop-labs\oop_lab_3\EntityContext\bin\Debug\net8.0\Entity.dll
+D:\oop-labs\oop_lab_3\EntityContext\bin\Debug\net8.0\Entity.pdb
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\EntityContext.csproj.AssemblyReference.cache
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\EntityContext.GeneratedMSBuildEditorConfig.editorconfig
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\EntityContext.AssemblyInfoInputs.cache
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\EntityContext.AssemblyInfo.cs
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\EntityContext.csproj.CoreCompileInputs.cache
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\EntityCo.E7B552B2.Up2Date
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\EntityContext.dll
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\refint\EntityContext.dll
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\EntityContext.pdb
+D:\oop-labs\oop_lab_3\EntityContext\obj\Debug\net8.0\ref\EntityContext.dll

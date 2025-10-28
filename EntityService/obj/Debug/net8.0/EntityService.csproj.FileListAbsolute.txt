@@ -1,0 +1,17 @@
+D:\oop-labs\oop_lab_3\EntityService\bin\Debug\net8.0\EntityService.deps.json
+D:\oop-labs\oop_lab_3\EntityService\bin\Debug\net8.0\EntityService.dll
+D:\oop-labs\oop_lab_3\EntityService\bin\Debug\net8.0\EntityService.pdb
+D:\oop-labs\oop_lab_3\EntityService\bin\Debug\net8.0\Entity.dll
+D:\oop-labs\oop_lab_3\EntityService\bin\Debug\net8.0\EntityContext.dll
+D:\oop-labs\oop_lab_3\EntityService\bin\Debug\net8.0\EntityContext.pdb
+D:\oop-labs\oop_lab_3\EntityService\bin\Debug\net8.0\Entity.pdb
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\EntityService.csproj.AssemblyReference.cache
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\EntityService.GeneratedMSBuildEditorConfig.editorconfig
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\EntityService.AssemblyInfoInputs.cache
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\EntityService.AssemblyInfo.cs
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\EntityService.csproj.CoreCompileInputs.cache
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\EntitySe.5BF3A481.Up2Date
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\EntityService.dll
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\refint\EntityService.dll
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\EntityService.pdb
+D:\oop-labs\oop_lab_3\EntityService\obj\Debug\net8.0\ref\EntityService.dll

@@ -1,0 +1,50 @@
+[
+  {
+    "Id": "2cbebd8f-3bed-468e-80c9-e773525b51d1",
+    "FillColor": "red",
+    "BorderColor": "blue",
+    "Radius": 5,
+    "Area": 78.53981633974483,
+    "Circumference": 31.41592653589793
+  },
+  {
+    "Id": "9c5e0cff-be63-4bd7-8f6b-da0c9578cd94",
+    "FillColor": "green",
+    "BorderColor": "yellow",
+    "Radius": 3.5,
+    "Area": 38.48451000647496,
+    "Circumference": 21.991148575128552
+  },
+  {
+    "Id": "123821e6-fd1a-4db5-85fb-ee1a3eb1203d",
+    "FillColor": "purple",
+    "BorderColor": "orange",
+    "Radius": 7.2,
+    "Area": 162.8601631620949,
+    "Circumference": 45.23893421169302
+  },
+  {
+    "Id": "90a65a8a-6651-4f72-96c7-673a51e2b8fb",
+    "FillColor": "cyan",
+    "BorderColor": "magenta",
+    "Radius": 2.1,
+    "Area": 13.854423602330987,
+    "Circumference": 13.194689145077131
+  },
+  {
+    "Id": "d292a1b9-d948-457b-8ef9-4a436dc5a4b5",
+    "FillColor": "white",
+    "BorderColor": "black",
+    "Radius": 4.8,
+    "Area": 72.38229473870884,
+    "Circumference": 30.159289474462014
+  },
+  {
+    "Id": "2d41ea2f-434a-4a3e-bb3a-85daa072a79c",
+    "FillColor": "pink",
+    "BorderColor": "brown",
+    "Radius": 6.3,
+    "Area": 124.68981242097887,
+    "Circumference": 39.58406743523139
+  }
+]

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCircle xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Circle>
+    <Id>2cbebd8f-3bed-468e-80c9-e773525b51d1</Id>
+    <FillColor>red</FillColor>
+    <BorderColor>blue</BorderColor>
+    <Radius>5</Radius>
+  </Circle>
+  <Circle>
+    <Id>9c5e0cff-be63-4bd7-8f6b-da0c9578cd94</Id>
+    <FillColor>green</FillColor>
+    <BorderColor>yellow</BorderColor>
+    <Radius>3.5</Radius>
+  </Circle>
+  <Circle>
+    <Id>123821e6-fd1a-4db5-85fb-ee1a3eb1203d</Id>
+    <FillColor>purple</FillColor>
+    <BorderColor>orange</BorderColor>
+    <Radius>7.2</Radius>
+  </Circle>
+  <Circle>
+    <Id>90a65a8a-6651-4f72-96c7-673a51e2b8fb</Id>
+    <FillColor>cyan</FillColor>
+    <BorderColor>magenta</BorderColor>
+    <Radius>2.1</Radius>
+  </Circle>
+  <Circle>
+    <Id>d292a1b9-d948-457b-8ef9-4a436dc5a4b5</Id>
+    <FillColor>white</FillColor>
+    <BorderColor>black</BorderColor>
+    <Radius>4.8</Radius>
+  </Circle>
+  <Circle>
+    <Id>2d41ea2f-434a-4a3e-bb3a-85daa072a79c</Id>
+    <FillColor>pink</FillColor>
+    <BorderColor>brown</BorderColor>
+    <Radius>6.3</Radius>
+  </Circle>
+</ArrayOfCircle>
